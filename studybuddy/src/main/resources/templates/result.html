@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>PDF Summary</title>
+</head>
+<body>
+
+<h1>PDF Summary</h1>
+
+<p th:text="${summary}"></p>
+
+<br><br>
+
+<form action="/quiz" method="post">
+
+    <input type="hidden"
+           name="summary"
+           th:value="${summary}">
+
+    <button type="submit">
+        Generate Quiz
+    </button>
+
+</form>
+
+<br><br>
+
+<a href="/">Upload Another PDF</a>
+
+</body>
+</html>

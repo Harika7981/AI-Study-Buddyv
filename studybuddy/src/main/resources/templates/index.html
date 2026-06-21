@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>AI Study Buddy</title>
+</head>
+<body>
+
+<h1>AI Study Buddy</h1>
+
+<h3>Upload Your Notes</h3>
+
+<form action="/upload"
+      method="post"
+      enctype="multipart/form-data">
+
+    <input type="file" name="pdfFile">
+
+    <button type="submit">Upload</button>
+
+</form>
+
+</body>
+</html>
